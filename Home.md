@@ -6,7 +6,7 @@ Welcome to the PHPBasePlate wiki!
 
 **Table of Contents**
 
-* [Konstruct] (Intelligent Extensible Configuration Manager)
+* [Konstruct](Konstruct) (Intelligent Extensible Configuration Manager)
 * [common.php] (Startup Classes)
 * [BluePrint] (Template Engine)
 * [Blunder] (Error Logger)
