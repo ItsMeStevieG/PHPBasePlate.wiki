@@ -7,8 +7,8 @@ Welcome to the PHPBasePlate wiki!
 **Table of Contents**
 
 * [Konstruct](Konstruct) (Intelligent Extensible Configuration Manager)
-* [common.php] (Startup Classes)
-* [BluePrint] (Template Engine)
-* [Blunder] (Error Logger)
-* [OOPSQL]
-* [TimeMachine] (TimeZone/Time Conversion Manager)
+* [common.php](common.php) (Startup Classes)
+* [BluePrint](BluePrint) (Template Engine)
+* [Blunder](Blunder) (Error Logger)
+* [OOPSQL](OOPSQL)
+* [TimeMachine](TimeMachine) (TimeZone/Time Conversion Manager)
