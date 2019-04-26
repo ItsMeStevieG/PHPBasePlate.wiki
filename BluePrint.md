@@ -14,12 +14,10 @@ $multiset=array(
 "MetaDescription"=>"ComputerM8 - I.T. services, sales, support, remote assistance, web design, web hosting, troubleshooting, networking, custom built computers and more.",
 "MetaKeywords"=>"Computer Repair, Computer Engineer, Web Design, Web Application Design, Web Developer, PHP, HTML, CSS",
 "PageAuthor"=>"Steven Graham",
-"URL_IMAGES"=>URL_IMAGES,
-"URL_CSS"=>URL_CSS,
 "BodyContent"=>$content
 );
 $template->multiSet($multiset);
-echo $page->output();
+echo $template->output();
 ~~~
 
 You can set multiple SuperTagz at once using the multiset function shown above. This uses the array `key=>value` format. Each of the SuperTagz specified can then be used in the template (ie ...`<head><title>[@PageTitle]</title></head><body>[@BodyContent]</body>`...)
