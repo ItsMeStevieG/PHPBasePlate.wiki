@@ -14,41 +14,43 @@ A list of valid timezones can be found at http://www.php.net/manual/en/timezones
 Would return the current timezone
 Example: `Australia/Sydney`
 
-~~~
+```php
 $TIMEZONE=$timeMac->getTZ("full");
 die("<pre>".print_r($TIMEZONE,true)."</pre>");
-~~~
+```
 
 would return an array of the current timezone and is Daylight time is active or not
 
 Example:
-~~~
+```php
 Array
 (
     [timezone] => Australia/Sydney
     [dstactive] => 1
 )
-~~~
+```
 
 or
 
-~~~
+```php
 Array
 (
     [timezone] => Australia/Brisbane
     [dstactive] => 0
 )
-~~~
+```
 
 List All TimeZones
 ===
 An array can be populated with a list of timezones in the Country/City Format as shown below
 
 Example:
-`$RETURN=$timeMac->getTimeZones('basic');`
+```php
+$RETURN=$timeMac->getTimeZones('basic');
+```
 
 RETURNS:
-~~~
+```php
 Array
 (
     [0] => Africa/Abidjan
@@ -69,13 +71,15 @@ Array
     [15] => Africa/Conakry
     [16] => Africa/Dakar
     ...
-~~~
+```
 
 Example 2:
-`$RETURN=$timeMac->getTimeZones('full');`
+```php
+$RETURN=$timeMac->getTimeZones('full');
+```
 
 RETURNS:
-~~~
+```php
 Array
 (
     [Africa] => Array
@@ -97,13 +101,15 @@ Array
             [1] => Anchorage
             [2] => Anguilla
             ...
-~~~
+```
 
 Example 3:
-`$RETURN=$timeMac->getTimeZones('countries');`
+```php
+$RETURN=$timeMac->getTimeZones('countries');
+```
 
 RETURNS:
-~~~
+```php
 Array
 (
     [0] => Africa
@@ -118,27 +124,27 @@ Array
     [9] => Pacific
     [10] => UTC
 )
-~~~
+```
 
 Time Conversion
 ===
 Can be used to convert times between TimeZones.
 
 Example 1:
-~~~
+```php
 $sourcetime="2000-01-01 17:30:00";
 $RETURN=$timeMac->timeZoneConvert($sourcetime, "Australia/Sydney", "UTC");
-~~~
+```
 
 RETURNS:
 `2000-01-01 06:30:00`
 
 
 Example 2:
-~~~
+```php
 $sourcetime=date("Y-m-d H:i:s");
 $RETURN=$timeMac->timeZoneConvert($sourcetime, "Australia/Sydney", "America/New_York");
-~~~
+```
 
 RETURNS:
 `2017-02-25 10:28:14`
