@@ -33,7 +33,7 @@ Database & URL Configuration
 `define("LOC", 0);` This setting when changed sets which configuration set is active ie. `$CFG[0]` or `$CFG[1]`etc
 
 Below you will see an example of a server configuration
-~~~
+
 ```php
 //Server 1: Development Server
 $CFG[0]["DB_HOSTNAME"] = "localhost";
@@ -59,7 +59,6 @@ $CFG[1]["ADMIN_EMAIL"] = "admin@host2.example.com";
 $CFG[1]["PROJECT_NAME"] = "Example Project Name";
 $CFG[1]["PROJECT_VERSION"] = "1.0.0";
 ```
-~~~
 
 You will notice that each variable has a number ie `$CFG[0]`, you can add addition server configuration set by adding `$CFG[1]` and so on.
 
