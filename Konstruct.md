@@ -21,7 +21,7 @@ Opening config.php you will be presented with the central configuration.
 
 **ERROR HANDLING/TIMEZONE/DB/THEME CONFIG**
 ---
-1. `define("SHOW_ERRORS", true); `will turn on the PHP ini_set('display errors') setting
+1. ```php define("SHOW_ERRORS", true); ```will turn on the PHP ini_set('display errors') setting
 2. `define("ERROR_LEVEL", "E_ALL ^ E_NOTICE");`  will set the PHP error_reporting error level. More Information can be found here http://php.net/manual/en/function.error-reporting.php
 3. `define("TIMEZONE", "Australia/Sydney");` Allows you to set the timezoneusing PHP date_default_timezone_set(). More information in TimeZones and formats can be found here http://www.php.net/manual/en/timezones.php
 4. `define("DB_ENABLE", false);`  Enables/Disables OOPSQL MySQLi Database Connection
