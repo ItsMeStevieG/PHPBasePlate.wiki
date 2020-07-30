@@ -1,14 +1,14 @@
 BluePrint Template Engine
 ===
 By default the BluePrint Engine is started in common.php
-~~~
+```php
 require_once(LOC_CLASSES."BluePrint.class.php"); //Include BluePrint Template Engine
 $template=new BluePrint(THEME_PATH); //BluePrint Theme Switcher
-~~~
+```
 
 The Blueprint template engine can be called as follows
 
-~~~
+```php
 $multiset=array(
 "PageTitle"=>"Welcome to ComputerM8",
 "MetaDescription"=>"ComputerM8 - I.T. services, sales, support, remote assistance, web design, web hosting, troubleshooting, networking, custom built computers and more.",
@@ -18,7 +18,7 @@ $multiset=array(
 );
 $template->multiSet($multiset);
 echo $template->output();
-~~~
+```
 
 You can set multiple SuperTagz at once using the multiset function shown above. This uses the array `key=>value` format. Each of the SuperTagz specified can then be used in the template (ie ...`<head><title>[@PageTitle]</title></head><body>[@BodyContent]</body>`...)
 
