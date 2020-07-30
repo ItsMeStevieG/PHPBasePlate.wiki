@@ -20,7 +20,7 @@ $template->multiSet($multiset);
 echo $template->output();
 ```
 
-You can set multiple SuperTagz at once using the multiset function shown above. This uses the array `key=>value` format. Each of the SuperTagz specified can then be used in the template (ie ...`html <head><title>[@PageTitle]</title></head><body>[@BodyContent]</body> `...)
+You can set multiple SuperTagz at once using the multiset function shown above. This uses the array `key=>value` format. Each of the SuperTagz specified can then be used in the template (ie ...`<head><title>[@PageTitle]</title></head><body>[@BodyContent]</body>`...)
 
 Alternatively you can specify a single tag as follows
 `$template->set("DATE", date("Y-m-d"));`
