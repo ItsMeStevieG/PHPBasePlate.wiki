@@ -29,8 +29,8 @@ This could then be called in the template file like this `[@date]`
 
 BluePrint has the ability to output the contents of theme files or php variables, see the following example.
 
-~~~
+```php
 $myvar="The date is [@DATE] and the PHP version is [@PHP_VERSION]";
 $content=$template->output($myvar);
 echo $content;
-~~~
+```
