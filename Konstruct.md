@@ -1,6 +1,7 @@
 Konstruct (Intelligent Extensible Configuration Manager)
 ===
 **Directory Structure**
+
 ![](http://a.fsdn.com/con/app/proj/phpbaseplate/screenshots/Screen%20Shot%202017-02-25%20at%2011.59.37%20PM.png/1)
 
 The Directory Structure (shown in the image above) consists of 2 main directories, **includes** and **resources**.
