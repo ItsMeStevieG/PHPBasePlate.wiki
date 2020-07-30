@@ -5,7 +5,9 @@ Blunder Error logger is automatically started in the common.php file.
 Blunder has 3 Modes:
 
 Example 1: 
-```php $elog=new errorLogger(); //Default Mode: Log to Logs Folder ````
+```php 
+$elog=new errorLogger(); //Default Mode: Log to Logs Folder 
+```
 
 Example 2: 
 ```php
