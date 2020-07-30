@@ -34,6 +34,7 @@ Database & URL Configuration
 
 Below you will see an example of a server configuration
 ~~~
+```php
 //Server 1: Development Server
 $CFG[0]["DB_HOSTNAME"] = "localhost";
 $CFG[0]["DB_USERNAME"] = "root";
@@ -57,6 +58,7 @@ $CFG[1]["ADMIN_URL"] = "http://host2.example.com/admin/";
 $CFG[1]["ADMIN_EMAIL"] = "admin@host2.example.com";
 $CFG[1]["PROJECT_NAME"] = "Example Project Name";
 $CFG[1]["PROJECT_VERSION"] = "1.0.0";
+```
 ~~~
 
 You will notice that each variable has a number ie `$CFG[0]`, you can add addition server configuration set by adding `$CFG[1]` and so on.
