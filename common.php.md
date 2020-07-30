@@ -3,7 +3,7 @@ Common.php
 The Common.php is used to include or instantiate any classes/functions files that need to be loaded at startup.
 ​
 Lets take a look at the default common.php
-~~~
+```php
 <?php
 ### Include every class and function set we use
 require_once(LOC_CLASSES."ToolChest.class.php"); //Include ToolChest Utilities
@@ -36,7 +36,7 @@ $KonstructBPPaths=array(
 );
 $template->multiSet($KonstructBPPaths);
 ?>
-~~~
+```
 ​
 You will notice that the Konstuct paths are exported to the theme manager at startup so that they can be easily accessed within templates. This ins fantastic as it cuts down the amount of work required coding and remembering path names.
 ​
